@@ -1,0 +1,293 @@
+{
+  "edges": [
+    {
+      "fromNode": "82ce9bf345315eb6",
+      "fromSide": "bottom",
+      "id": "4948b6aab698135f",
+      "label": "Prompt",
+      "toNode": "bf73ce1210e3fbf8",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "93d8f3c5c631c27f",
+      "fromSide": "right",
+      "id": "f4309b01880e74b4",
+      "toNode": "370f4ed7b14d6135",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "8ee37ca35284a02b",
+      "fromSide": "bottom",
+      "id": "dd855dc70b45bcb0",
+      "toNode": "bf73ce1210e3fbf8",
+      "toSide": "bottom"
+    },
+    {
+      "fromNode": "bf73ce1210e3fbf8",
+      "fromSide": "top",
+      "id": "9157332c9efdbba8",
+      "toNode": "8ee37ca35284a02b",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "93d8f3c5c631c27f",
+      "fromSide": "right",
+      "id": "3e6110cad08bdd32",
+      "toNode": "028c14b7cdb5f18c",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "93d8f3c5c631c27f",
+      "fromSide": "right",
+      "id": "419a83c69fc36945",
+      "toNode": "944edbef78d35851",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "bf73ce1210e3fbf8",
+      "fromSide": "top",
+      "id": "4c34a5f105495ede",
+      "toNode": "8ee37ca35284a02b",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "bf73ce1210e3fbf8",
+      "fromSide": "top",
+      "id": "bca074040de75e13",
+      "toNode": "8ee37ca35284a02b",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "b7206705a1590c71",
+      "fromSide": "bottom",
+      "id": "f1d2ab45cfcc02f2",
+      "toNode": "04c8bde61835a2d5",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "b7206705a1590c71",
+      "fromSide": "bottom",
+      "id": "b2dd501628a40b7f",
+      "toNode": "129430cd50e48960",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "b7206705a1590c71",
+      "fromSide": "bottom",
+      "id": "391f9dff79afffd4",
+      "toNode": "a04e3273dcba4500",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "b7206705a1590c71",
+      "fromSide": "bottom",
+      "id": "683a42683ed692c0",
+      "toNode": "3ac0353f95633ab9",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "bf73ce1210e3fbf8",
+      "fromSide": "right",
+      "id": "7bf33d6183a2d3c6",
+      "toNode": "93d8f3c5c631c27f",
+      "toSide": "top"
+    }
+  ],
+  "nodes": [
+    {
+      "color": "3",
+      "file": "Agentic/notes/agentic ai.md",
+      "height": 684,
+      "id": "a61792de1a6d1939",
+      "type": "file",
+      "width": 535,
+      "x": -302,
+      "y": -1046
+    },
+    {
+      "color": "3",
+      "height": 99,
+      "id": "73bde76d261468bc",
+      "text": "https://docs.langchain.com/oss/python/langchain/quickstart\n\nhttps://mastra.ai/guides/getting-started/next-js",
+      "type": "text",
+      "width": 523,
+      "x": -304,
+      "y": -1204
+    },
+    {
+      "file": "Agentic/notes/adp tool-use.md",
+      "height": 400,
+      "id": "129430cd50e48960",
+      "type": "file",
+      "width": 333,
+      "x": 669,
+      "y": -1055
+    },
+    {
+      "color": "3",
+      "height": 51,
+      "id": "b7206705a1590c71",
+      "text": "Agentic Design Patterns",
+      "type": "text",
+      "width": 250,
+      "x": 909,
+      "y": -1273
+    },
+    {
+      "file": "Agentic/notes/adp planning.md",
+      "height": 400,
+      "id": "a04e3273dcba4500",
+      "type": "file",
+      "width": 307,
+      "x": 1043,
+      "y": -1059
+    },
+    {
+      "file": "Agentic/notes/agent evals.md",
+      "height": 208,
+      "id": "b36c9b4f8a92116a",
+      "type": "file",
+      "width": 1379,
+      "x": 297,
+      "y": -589
+    },
+    {
+      "file": "Agentic/notes/adp reflection.md",
+      "height": 400,
+      "id": "04c8bde61835a2d5",
+      "type": "file",
+      "width": 320,
+      "x": 300,
+      "y": -1061
+    },
+    {
+      "file": "Agentic/notes/adp multi-agent.md",
+      "height": 400,
+      "id": "3ac0353f95633ab9",
+      "type": "file",
+      "width": 274,
+      "x": 1401,
+      "y": -1065
+    },
+    {
+      "color": "2",
+      "height": 54,
+      "id": "028c14b7cdb5f18c",
+      "text": "Tool-3",
+      "type": "text",
+      "width": 170,
+      "x": -662,
+      "y": -547
+    },
+    {
+      "color": "2",
+      "height": 54,
+      "id": "944edbef78d35851",
+      "text": "Tool-1",
+      "type": "text",
+      "width": 170,
+      "x": -662,
+      "y": -695
+    },
+    {
+      "color": "2",
+      "height": 54,
+      "id": "370f4ed7b14d6135",
+      "text": "Tool-2",
+      "type": "text",
+      "width": 170,
+      "x": -662,
+      "y": -621
+    },
+    {
+      "color": "5",
+      "height": 54,
+      "id": "8ee37ca35284a02b",
+      "text": "LLMS",
+      "type": "text",
+      "width": 148,
+      "x": -1417,
+      "y": -676
+    },
+    {
+      "color": "1",
+      "height": 54,
+      "id": "82ce9bf345315eb6",
+      "text": "User Input",
+      "type": "text",
+      "width": 148,
+      "x": -1174,
+      "y": -885
+    },
+    {
+      "color": "6",
+      "height": 50,
+      "id": "1483773371a8bda7",
+      "text": "Models are only good as the context give to them",
+      "type": "text",
+      "width": 412,
+      "x": -1607,
+      "y": -821
+    },
+    {
+      "color": "3",
+      "height": 50,
+      "id": "93d8f3c5c631c27f",
+      "text": "MCP Client",
+      "type": "text",
+      "width": 184,
+      "x": -990,
+      "y": -593
+    },
+    {
+      "color": "3",
+      "height": 54,
+      "id": "bf73ce1210e3fbf8",
+      "text": "Agent/Agentic System\nBasically Loop",
+      "type": "text",
+      "width": 222,
+      "x": -1214,
+      "y": -667
+    },
+    {
+      "color": "2",
+      "height": 146,
+      "id": "f43e0c8370d08b98",
+      "text": "https://mcpservers.org/\n\nhttps://github.com/github/github-mcp-server/blob/main/cmd/github-mcp-server/main.go",
+      "type": "text",
+      "width": 434,
+      "x": -764,
+      "y": -144
+    },
+    {
+      "color": "2",
+      "file": "Agentic/notes/mcp.md",
+      "height": 633,
+      "id": "919db9078a3498b5",
+      "type": "file",
+      "width": 432,
+      "x": -295,
+      "y": -154
+    },
+    {
+      "color": "2",
+      "file": "Agentic/notes/mcp architecure.md",
+      "height": 599,
+      "id": "fbf1cb40d3b69fb2",
+      "type": "file",
+      "width": 652,
+      "x": 163,
+      "y": -148
+    },
+    {
+      "color": "6",
+      "height": 213,
+      "id": "55c8d29b5a7ccc40",
+      "text": "Whole Flow:\n\n1. Agent -\u003e LLM(What to do give to the LLM)\n2. LLM -\u003e it Says call tool\n3. Agent -\u003e MCP -\u003e Tool\n4. Tool -\u003e Result\n5. Agent -\u003e LLM(Final Result)\n6. Return to User",
+      "type": "text",
+      "width": 425,
+      "x": -1370,
+      "y": -471
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "82bbff286d3fbee2",
+    "type": "split",
+    "children": [
+      {
+        "id": "a36edf0f50051d95",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5585d675eceb0007",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Agentic/Agentic.canvas",
+                "viewState": {
+                  "x": 34.5,
+                  "y": -913.0321126760564,
+                  "zoom": -1.2091238201809362
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Agentic"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "29533e3aee0d6cce",
+    "type": "split",
+    "children": [
+      {
+        "id": "d8f0052366188447",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2879420900617d76",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "555400c632996b59",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "75faa766617d60a4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8587ec6f850acfbb",
+    "type": "split",
+    "children": [
+      {
+        "id": "33eeffad072dc2f2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "895123fb99162f0e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Agentic/Agentic.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Agentic"
+            }
+          },
+          {
+            "id": "bcb90a307307576d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Agentic/Agentic.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Agentic"
+            }
+          },
+          {
+            "id": "8263deaa118f074d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e2eba943a12e556f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f2b0fc763a2ad3db",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Agentic/Agentic.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Agentic"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "5585d675eceb0007",
+  "lastOpenFiles": [
+    "Agentic/notes/mcp.md",
+    "Agentic/notes/mcp architecure.md",
+    "Agentic/notes/agentic ai.md",
+    "Agentic/notes/agent evals.md",
+    "Agentic/notes/adp tool-use.md",
+    "Agentic/notes/adp reflection.md",
+    "Agentic/notes/adp planning.md",
+    "Agentic/notes/adp multi-agent.md",
+    "Agentic/images/Pasted image 20260423134539.png",
+    "Agentic/images/Pasted image 20260423134443.png",
+    "Agentic/images/Pasted image 20260423134431.png",
+    "Agentic/images/Pasted image 20260423134238.png",
+    "Agentic/images/Pasted image 20260423103205.png",
+    "Agentic/images/Pasted image 20260423102857.png",
+    "Agentic/images/Pasted image 20260423102404.png",
+    "Agentic/notes",
+    "Agentic/images",
+    "Agentic/Agentic.canvas",
+    "Agentic",
+    "Agentic/notes/Pasted image 20260423102857.png",
+    "Agentic/notes/Pasted image 20260423134238.png",
+    "Agentic/notes/Pasted image 20260423102404.png",
+    "Agentic/notes/znotes/adp planning.md",
+    "Agentic/notes/znotes/adp multi-agent.md",
+    "Agentic/notes/znotes/adp tool-use.md",
+    "Agentic/notes/znotes/adp reflection.md",
+    "Agentic/notes/znotes/agent evals.md",
+    "Agentic/notes/znotes/agentic ai.md",
+    "Agentic/notes/znotes/mcp.md",
+    "Agentic/notes/znotes/mcp architecure.md"
+  ]
+}

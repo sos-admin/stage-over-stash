@@ -1,0 +1,1 @@
+Multiple agents will work together to reach output, it can be useful to speed up process or there would be case like where all agents are having different capabilities
